@@ -1,0 +1,318 @@
+Tortuga_Tavern_1 {
+Todos os boatos de @<GetCityName> estão à sua disposição. O que deseja saber?
+}
+Tortuga_Tavern_2 {
+Estávamos justamente falando sobre isso. Você provavelmente já esqueceu...
+}
+Tortuga_Tavern_3 {
+Essa é a terceira vez hoje que você menciona esse assunto...
+}
+Tortuga_Tavern_4_m {
+Por que você fica repetindo a mesma coisa como um papagaio...
+}
+Tortuga_Tavern_4_f {
+Por que você fica repetindo a mesma coisa como um papagaio...
+}
+Tortuga_Tavern_5 {
+Sabe, @<NPChar>, talvez em outra ocasião.
+}
+Tortuga_Tavern_6_m {
+Certo, esqueci de algo...
+}
+Tortuga_Tavern_6_f {
+Certo, esqueci de algo...
+}
+Tortuga_Tavern_7 {
+É, terceira vez é a certa, né...
+}
+Tortuga_Tavern_8 {
+É, tá bom...
+}
+Tortuga_Tavern_9 {
+Escute, onde posso encontrar François Gontier? Ele já deveria ter chegado a Tortuga.
+}
+Tortuga_Tavern_10 {
+Escute, você conhece o bucaneiro Pierre the Picard?
+}
+Tortuga_Tavern_11_m {
+Ei, você está sabendo? Estou sendo esperado aqui, acabei de chegar de Curaçao...
+}
+Tortuga_Tavern_11_f {
+Escuta, você está por dentro? Estou sendo esperado aqui, acabei de chegar de Curaçao...
+}
+Tortuga_Tavern_12 {
+Onde está a pessoa que estava me esperando no quarto lá em cima?
+}
+Tortuga_Tavern_13 {
+Você sabe onde posso encontrar o bucaneiro Laurens de Graaf?
+}
+Tortuga_Tavern_14 {
+Amigo, você pode me dizer como encontrar o Rock, o Brasileiro?
+}
+Tortuga_Tavern_15 {
+Quais são as novidades em Tortuga?
+}
+Tortuga_Tavern_16 {
+Me diga, os holandeses de Curaçao costumam te visitar com frequência?
+}
+Tortuga_Tavern_17 {
+Me diga, os holandeses de Curaçao te visitam com frequência?
+}
+Tortuga_Tavern_18 {
+Claro que eu o conheço. Ele alugou um quarto comigo e pagou um ano adiantado!
+}
+Tortuga_Tavern_19_m {
+Ei, você já não me perguntou sobre isso?
+}
+Tortuga_Tavern_19_f {
+Ei, você já não me perguntou sobre isso?
+}
+Tortuga_Tavern_20 {
+Hmm, já conversamos sobre o Pierre...?
+}
+Tortuga_Tavern_21 {
+Será que você pode parar de me distrair? Posso chamar o Pierre se está tão ansioso para vê-lo.
+}
+Tortuga_Tavern_22 {
+Ora, veja só! Parece que ele tem bastante dinheiro...
+}
+Tortuga_Tavern_23_m {
+Ele perguntou? Bom, provavelmente...
+}
+Tortuga_Tavern_23_f {
+Eu perguntei? Bom, talvez...
+}
+Tortuga_Tavern_24 {
+É, verdade, você falou disso, desculpa...
+}
+Tortuga_Tavern_25_m {
+Não, não precisa. Eu mesma vou encontrá-lo...
+}
+Tortuga_Tavern_25_f {
+Não, tudo bem. Eu mesma vou encontrá-lo...
+}
+Tortuga_Tavern_26 {
+Claro! O Morgan o convidou recentemente para participar de um ataque às minas de prata espanholas. Parece que chegaram bem na hora.
+}
+Tortuga_Tavern_27 {
+Foi só sorte, o que mais posso dizer...
+}
+Tortuga_Tavern_28 {
+Mas ele não está no quarto agora. Volte mais tarde e você o encontra.
+}
+Tortuga_Tavern_29 {
+Obrigado, farei exatamente isso.
+}
+Tortuga_Tavern_30 {
+Entendido. Suba as escadas — tem um sujeito esperando por você lá em cima.
+}
+Tortuga_Tavern_31_m {
+Você já me fez essa pergunta hoje.
+}
+Tortuga_Tavern_31_f {
+Você já me fez essa pergunta hoje.
+}
+Tortuga_Tavern_32 {
+De novo?
+}
+Tortuga_Tavern_33 {
+Será que você pode parar de me distrair do meu trabalho?
+}
+Tortuga_Tavern_34 {
+Obrigado, camarada.
+}
+Tortuga_Tavern_35_m {
+Isso mesmo, eu perguntei...
+}
+Tortuga_Tavern_35_f {
+Isso mesmo, eu perguntei...
+}
+Tortuga_Tavern_36 {
+Hm, desculpe...
+}
+Tortuga_Tavern_37 {
+Tudo bem, não vou. Desculpe...
+}
+Tortuga_Tavern_38 {
+Saiu há cerca de uma hora, disse que você ia demorar um pouco mais...
+}
+Tortuga_Tavern_39_m {
+Você já me fez essa pergunta hoje.
+}
+Tortuga_Tavern_39_f {
+Você já me fez essa pergunta hoje.
+}
+Tortuga_Tavern_40 {
+De novo?
+}
+Tortuga_Tavern_41 {
+Será que você poderia parar de me distrair do meu trabalho?
+}
+Tortuga_Tavern_42 {
+Droga! Você sabe quem ele é e para onde foi?
+}
+Tortuga_Tavern_43_m {
+Isso mesmo, eu perguntei...
+}
+Tortuga_Tavern_43_f {
+Isso mesmo, eu perguntei...
+}
+Tortuga_Tavern_44 {
+Hm, desculpe...
+}
+Tortuga_Tavern_45 {
+Tudo bem, não vou. Desculpe...
+}
+Tortuga_Tavern_46 {
+Ele apareceu aqui anteontem, disse logo de cara que estava esperando alguém. Perguntou sobre navios vindos de Curaçao. Parece que estava esperando por você. Quanto a onde ele foi — não faço ideia.
+}
+Tortuga_Tavern_47 {
+E você realmente não sabe nada sobre ele?
+}
+Tortuga_Tavern_48 {
+Nunca o vi antes, mas é um bom hóspede — pagou o dobro pelo quarto. Isso é tudo que posso dizer.
+}
+Tortuga_Tavern_49 {
+Então, obrigado por isso, pelo menos...
+}
+Tortuga_Tavern_50 {
+Você não vai encontrá-lo em Tortuga agora. Ele saiu da cidade há algumas semanas. Aposto que foi caçar espanhóis de novo...
+}
+Tortuga_Tavern_51 {
+E você realmente não sabe para onde ele foi?
+}
+Tortuga_Tavern_52 {
+Um bucaneiro normalmente não sai por aí contando seus planos.
+}
+Tortuga_Tavern_53 {
+Entendo... E quem eu poderia procurar para saber disso?
+}
+Tortuga_Tavern_54 {
+E para que você precisa disso?
+}
+Tortuga_Tavern_55_m {
+Preciso dele com urgência para um assunto muito importante. Procurei por ele em Bermuda, agora estou procurando aqui. Eu sou holandês, assim como Laurens...
+}
+Tortuga_Tavern_55_f {
+Preciso dele com urgência para um assunto muito importante. Procurei por ele em Bermuda, agora estou procurando aqui. Eu sou holandês, assim como Loran...
+}
+Tortuga_Tavern_56 {
+Tudo bem, vou te contar, já que você insiste. Ouvi dizer que ele está navegando perto de Cartagena. De Graaf comanda uma fragata chamada 'Cominte'.
+}
+Tortuga_Tavern_57 {
+Entendi. Valeu, amigo.
+}
+Tortuga_Tavern_58 {
+Depende do que você precisa dele. É urgente?
+}
+Tortuga_Tavern_59 {
+Preciso dele com urgência, tenho assuntos importantes a tratar com ele.
+}
+Tortuga_Tavern_60 {
+Então isso é um problema. Rock partiu para Maracaibo em sua corveta — ele vai ficar navegando por perto até encontrar um galeão com uma carga decente.
+}
+Tortuga_Tavern_61 {
+É mesmo! Que ótimo, pois eu também preciso ir para essa região. Espero encontrá-lo por lá. Obrigado.
+}
+Tortuga_Tavern_62 {
+Não foi nada...
+}
+Tortuga_Tavern_63 {
+Se cuida, velho amigo.
+}
+Tortuga_Tavern_64 {
+A mesma velha história, ainda lutando contra esses malditos papistas.
+}
+Tortuga_Tavern_65 {
+Ah, isso sim é uma coisa boa. E quanto às mulheres papistas — tem alguma na sua cidade? Ouvi dizer que essas moças são bem temperamentais...
+}
+Tortuga_Tavern_66 {
+Até pouco tempo atrás, não havia nenhuma. Mas agora nosso estimado Governador-Geral d’Ogeron conseguiu uma espanhola, uma verdadeira beleza. O Governador-Geral anda sorrindo de orelha a orelha do amanhecer até tarde da noite. Não posso dizer o que acontece depois que escurece, heh-heh...
+}
+Tortuga_Tavern_67 {
+Aí está! E quem é ela, essa mulher corajosa?
+}
+Tortuga_Tavern_68 {
+Donna Anna — é assim que todos a chamam. Ouvi dizer que ela é de Havana.
+}
+Tortuga_Tavern_69 {
+Os corsários ainda não chegaram a Havana. Como ela foi parar com d’Ogeron — será que foi levada a bordo de um galeão espanhol?
+}
+Tortuga_Tavern_70 {
+Não, não, o sentimento é recíproco aqui. Doña Anna ama nosso governador-geral tanto quanto ele a ama. Ouvi dizer que eles se conheceram ainda no Velho Mundo. Ela foi trazida para Tortuga por um dos oficiais de confiança do governador-geral — Henri d’Estrées — mas ninguém sabe onde ele a encontrou.
+}
+Tortuga_Tavern_71 {
+Entendo... E onde está esse Henri d'Estrées agora?
+}
+Tortuga_Tavern_72 {
+Provavelmente na casa dele. Ele tem uma casa aqui na ilha.
+}
+Tortuga_Tavern_73_m {
+Vejo que Tortuga está prosperando, e isso me deixa muito feliz. Se cuida, amigo.
+}
+Tortuga_Tavern_73_f {
+Vejo que Tortuga está prosperando, e isso me deixa realmente feliz. Se cuida, amigo.
+}
+Tortuga_Tavern_74 {
+Eles existem, mas o que isso importa pra você?
+}
+Tortuga_Tavern_75 {
+Os holandeses? Estão por aí, estão por aí...
+}
+Tortuga_Tavern_76 {
+Estávamos justamente falando sobre os holandeses hoje...
+}
+Tortuga_Tavern_77 {
+Não quero mais falar sobre os holandeses...
+}
+Tortuga_Tavern_78 {
+Estou esperando alguém de Willemstad aqui. Então vou precisar alugar um quarto com você por cerca de uma semana.
+}
+Tortuga_Tavern_79 {
+Olá!
+}
+Tortuga_Tavern_80 {
+Eles disseram a verdade...
+}
+Tortuga_Tavern_81 {
+Tudo bem, como você quiser...
+}
+Tortuga_Tavern_82 {
+Sem problema, o quarto está disponível. Pague 35 moedas por uma semana — e é seu.
+}
+Tortuga_Tavern_83 {
+Eu te pago cem moedas por uma semana — trinta e cinco moedas não é nada...
+}
+Tortuga_Tavern_84_m {
+Heh, muito obrigado, alma gentil. Não vou recusar algumas moedas. E você pode usar o quarto quando quiser — está disponível.
+}
+Tortuga_Tavern_84_f {
+Heh, muito obrigado, senhora. Não vou recusar algumas moedas. E você pode pegar o quarto quando quiser, está disponível.
+}
+Tortuga_Tavern_85 {
+Obrigado.
+}
+Tortuga_Tavern_86 {
+François Gontier? Quem seria esse? Não conheço ninguém com esse nome.
+}
+Tortuga_Tavern_87 {
+Bem, ele é o capitão da corveta '@<pchar>'.
+}
+Tortuga_Tavern_88_m {
+Não faço a menor ideia, camarada. E tenho certeza de que nenhuma corveta com esse nome atracou em nosso porto.
+}
+Tortuga_Tavern_88_f {
+Não faço a menor ideia, senhora. E tenho certeza de que nenhum navio desse nome atracou em nosso porto.
+}
+Tortuga_Tavern_89 {
+Certo, você viu algum estranho na cidade recentemente?
+}
+Tortuga_Tavern_90_m {
+Ora, essa é uma pergunta! Aqui é uma cidade portuária, não uma vila qualquer. Estranhos aparecem aqui todos os dias... Mas ouvi falar de uns tipos esquisitos que chegaram recentemente. Estão sempre juntos, os cinco, com a mão no cabo da espada como se estivessem em território inimigo. A patrulha já deu uma olhada neles—nada suspeito. Mas posso garantir que não vieram em uma corveta—não há nenhuma corveta no porto nem ancorada, entendeu?
+}
+Tortuga_Tavern_90_f {
+Ora, você perguntou! Esta é uma cidade portuária, não uma vila qualquer. Estranhos aparecem aqui todos os dias... Embora, ouvi falar de um grupo estranho que chegou recentemente. Eles andam sempre juntos, os cinco, e mantêm a mão no cabo da espada como se estivessem em território inimigo. A patrulha já os investigou — nada suspeito. Mas com certeza não vieram em uma corveta — não há nenhuma corveta no porto ou ancorada, entende?
+}
+Tortuga_Tavern_91 {
+Hmm... Entendi. Obrigado, @<npchar>.
+}

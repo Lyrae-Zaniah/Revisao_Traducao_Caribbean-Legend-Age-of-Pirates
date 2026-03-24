@@ -1,0 +1,309 @@
+SexEnding_1 {
+um
+}
+SexEnding_2 {
+de si mesmo
+}
+SexEnding_3 {
+zarpar
+}
+SexEnding_4 {
+comeu
+}
+SexEnding_5 {
+fez
+}
+SexEnding_6 {
+hã?
+}
+SexEnding_7 {
+mu
+}
+SexEnding_8 {
+y
+}
+SexEnding_9 {
+estava indo
+}
+SexEnding_10 {
+comeu
+}
+SexEnding_11 {
+y
+}
+SexEnding_12 {
+do / da / dos / das
+}
+SexEnding_13 {
+(final feminino, por exemplo, "-a" para adjetivos/particípios femininos; depende do contexto, muitas vezes não traduzido em inglês)
+}
+SexEnding_14 {
+y
+}
+SexEnding_15 {
+do / da / dos / das
+}
+SexEnding_16 {
+ah
+}
+SexEnding_17 {
+ele
+}
+SexEnding_18 {
+em
+}
+SexEnding_19 {
+estalagem
+}
+SexEnding_20 {
+ka
+}
+SexEnding_21 {
+gelo
+}
+SexEnding_22 {
+estava cavalgando
+}
+SexEnding_23 {
+ь
+}
+SexEnding_24 {
+boia
+}
+SexEnding_25 {
+para ele
+}
+SexEnding_26 {
+para eles
+}
+SexEnding_27 {
+para
+}
+SexEnding_28 {
+tsa
+}
+SexEnding_29 {
+do mar
+}
+SexEnding_30 {
+carregado
+}
+SexEnding_31 {
+do mar
+}
+SexEnding_32 {
+ka
+}
+SexEnding_33 {
+Eu
+}
+SexEnding_34 {
+yo-ho
+}
+SexEnding_35 {
+clique
+}
+SexEnding_36 {
+a arma
+}
+SexEnding_37 {
+eixo
+}
+SexEnding_38 {
+do mar
+}
+SexEnding_39 {
+da forja
+}
+SexEnding_40 {
+na
+}
+SexEnding_41 {
+moça
+}
+SexEnding_42 {
+essa
+}
+SexEnding_43 {
+esses
+}
+SexEnding_44 {
+Uau
+}
+SexEnding_45 {
+vamos
+}
+SexEnding_46 {
+a loba
+}
+SexEnding_47 {
+do
+}
+SexEnding_48 {
+ika
+}
+SexEnding_49 {
+ele
+}
+SexEnding_50 {
+preço
+}
+SexEnding_51 {
+gostou
+}
+SexEnding_52 {
+do Ita
+}
+SexEnding_53 {
+moça
+}
+SexEnding_54 {
+ku
+}
+SexEnding_55 {
+do mar
+}
+SexEnding_56 {
+do
+}
+SexEnding_57 {
+tsam
+}
+SexEnding_58 {
+pedra
+}
+SexEnding_59 {
+Eu
+}
+SexEnding_61 {
+a
+}
+SexEnding_63 {
+dela
+}
+SexEnding_64 {
+do mar
+}
+SexEnding_65 {
+Eu como
+}
+SexEnding_66 {
+com uma prisão
+}
+SexEnding_67 {
+ela
+}
+SexEnding_68 {
+caroço
+}
+SexEnding_69 {
+este
+}
+SexEnding_70 {
+com um estalo
+}
+SexEnding_71 {
+da
+}
+SexEnding_72 {
+yna
+}
+SexEnding_73 {
+ovo
+}
+SexEnding_74 {
+ovo
+}
+SexEnding_75 {
+em outro
+}
+SexEnding_76 {
+rede
+}
+SexEnding_77 {
+do sul
+}
+SexEnding_78 {
+sim, senhor
+}
+SexEnding_79 {
+para ele
+}
+SexEnding_80 {
+em
+}
+SexEnding_81 {
+do mar
+}
+SexEnding_82 {
+tsu
+}
+SexEnding_83 {
+a estalagem
+}
+SexEnding_84 {
+hic
+}
+SexEnding_85 {
+do sono
+}
+SexEnding_86 {
+ok
+}
+SexEnding_87 {
+yar
+}
+SexEnding_88 {
+ra
+}
+SexEnding_89 {
+Sexta-feira
+}
+SexEnding_90 {
+da orelha
+}
+SexEnding_91 {
+forjando
+}
+SexEnding_92 {
+din
+}
+SexEnding_93 {
+bem
+}
+SexEnding_94 {
+ausente
+}
+SexEnding_95 {
+do saveiro
+}
+SexEnding_96 {
+verificar
+}
+SexEnding_97 {
+olá
+}
+SexEnding_98 {
+do mar
+}
+SexEnding_99 {
+lodo
+}
+SexEnding_100 {
+ela fez
+}
+SexEnding_101 {
+latindo
+}
+SexEnding_102 {
+passo
+}
+SexEnding_103 {
+da garota
+}
+SexEnding_104 {
+das algemas
+}
+SexEnding_105 {
+moça
+}
