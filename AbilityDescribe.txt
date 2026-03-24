@@ -11,8 +11,8 @@ BasicDefense {Artes Defensivas Básicas}
 perkBasicDefense {O dano recebido pelo personagem é reduzido em 10%.}
 AdvancedDefense {Especialista em Defesa}
 perkAdvancedDefense {O dano recebido pelo personagem é reduzido em 20%.}
-Ciras {Cuirassa}
-perkCiras {Esta vantagem permite ao personagem usar couraças.}
+Ciras {Couraça}
+perkCiras {Esta vantagem permite o personagem usar couraças.}
 BasicAttack {Artes de Ataque Básicas}
 perkBasicAttack {Adiciona 5% ao dano corpo a corpo do personagem.}
 HardHitter {Mão Pesada}
@@ -21,7 +21,7 @@ CriticalHit {Acerto Crítico}
 perkCriticalHit {O personagem tem 5% de chance de causar dano crítico ao inimigo ao atacar com uma arma corpo a corpo.}
 AdvancedAttack {Artes de Ataque Especialista}
 perkAdvancedAttack {Adiciona 10% ao dano corpo a corpo do personagem.}
-BladeDancer {Dança da Lâmina}
+BladeDancer {Dançarino das lâminas}
 perkBladeDancer {O personagem aprende uma técnica aprimorada de Ataque em Grupo. O bônus de dano do ataque giratório aumenta em 30#sBladeDancer#%.}
 Sliding {Golpe Irresistível}
 perkSliding {Os golpes têm 20#sSliding#% de chance extra de atravessar a defesa do inimigo.}
@@ -108,19 +108,19 @@ Esta habilidade aumenta o HP máximo do personagem em um ponto adicional a cada 
 ~
 Retroatividade – ao subir de nível, funciona como se o personagem tivesse essa habilidade desde o início da aventura.
 }
-EnergyPlus {Energia Crescente}
+EnergyPlus {Energia Extra}
 perkEnergyPlus
 {
 Aumenta os pontos máximos de energia do herói em um ponto adicional a cada novo nível.
 ~
 A retroatividade ao subir de nível funciona como se o personagem tivesse essa habilidade desde o início da aventura.
 }
-HawkEye {Olho de Diamante}
+HawkEye {Olhar de falcão}
 perkHawkEye
 {
 Permite que o personagem encontre certos itens com mais facilidade, graças a uma ajuda misteriosa.
 ~
-Por exemplo: gemas, anéis de missão e chaves.
+Por exemplo: gemas, anéis de missões e chaves.
 ~
 Com alta sorte, permite encontrar caveiras de cristal, mapas do tesouro e outros itens raros em barris no mapa global.
 }
@@ -135,7 +135,7 @@ As habilidades principais dessas funções navais receberão uma penalidade de -
 ~
 A penalidade diminui em 5% a cada 25 pontos de Liderança, até ser completamente eliminada.
 }
-Trustworthy {Arte do Engano}
+Trustworthy {Confiança Enganosa}
 perkTrustworthy
 {
 A reputação negativa do personagem não afeta mais a decisão de contratação da maioria dos empregadores, pois seu charme os engana.
@@ -185,16 +185,16 @@ CannonProfessional {Artilheiro Profissional}
 perkCannonProfessional {O dano causado a qualquer parte do navio inimigo é aumentado em 30#sCannonProfessional_damage#%. A chance de causar um acerto crítico torna-se 15#sCannonProfessional_critical#%.}
 LongRangeGrappling {Grappling de longo alcance}
 perkLongRangeGrappling {O alcance de abordagem é aumentado em 15%.}
-IronWill {Vontade de Ferro}
+IronWill {Determinação de Ferro}
 perkIronWill
 {
 A probabilidade de motim no navio por falta de pagamento e fome é reduzida.
 ~
 Funciona para o Personagem Principal e o Contramestre.
 }
-Brander {Brander}
+Brander {Brulote}
 perkBrander {Desbloqueia uma tática para enviar um navio aliado para detonar próximo a um navio inimigo, causando dano massivo.}
-Troopers {Desembarque unido}
+Troopers {Tropas}
 perkTroopers {Permite usar as tripulações de todos os navios da sua frota para atacar um forte, enviando-as como uma força unificada.}
 LootCollection {Saque rápido}
 perkLootCollection
@@ -205,20 +205,20 @@ Para ativar, é necessário falar com o contramestre.
 ~
 A habilidade depende do nível de "Abordagem" do contramestre e só está disponível durante abordagens e ataques à colônia.
 }
-Mentor {Treinamento da Tripulação}
+Mentor {Mentor}
 perkMentor {O personagem ganha a habilidade de realizar diversos exercícios navais, aumentando a experiência da tripulação em categorias específicas.
 ~
 A eficácia depende do nível de habilidade do instrutor e a habilidade tem um tempo de recarga.}
 MusketsShoot {Rajada de Mosquete}
 perkMusketsShoot
 {
-Antes do abordo, uma salva de mosquetes é disparada, matando até 75% da tripulação inimiga, mas nunca mais do que o número de atiradores.
+Antes da abordagem, uma salva de mosquetes é disparada, matando até 75% da tripulação inimiga, mas nunca mais do que o número de atiradores.
 ~
 O dano base de uma salva de mosquetes é aleatório e varia de 15#sMusketsShoot#% a 100% do número de tripulantes armados.
 ~
 As baixas inimigas dependem do tamanho do navio e da quantidade de Abordadores ativos.
 }
-GrapplingProfessional {Agarramento Profissional}
+GrapplingProfessional {Mestre da Abordagem}
 perkGrapplingProfessional {O alcance de abordagem aumenta em 25#sGrapplingProfessional#%. Agora é possível abordar um navio em qualquer ângulo e velocidade.}
 ShipSpeedUp {Aumentar Velocidade do Navio}
 perkShipSpeedUp {A velocidade máxima do navio é aumentada em 15%.}
@@ -226,27 +226,27 @@ ShipTurnRateUp {Aumento da Manobrabilidade do Navio}
 perkShipTurnRateUp {A manobrabilidade do navio é aumentada em 15%.}
 WindCatcher {Dinâmica do Navio Aumentada}
 perkWindCatcher {O personagem percebe até a menor mudança na direção do vento e sabe aproveitá-la. O navio acelera 10#sWindCatcher#% mais rápido.}
-SailsMan {Velas Rápidas}
+SailsMan {Especialista em Velas}
 perkSailsMan {Todas as operações com velas são realizadas 10#sSailsMan#% mais rápido.}
-StormProfessional {Navegação em tempestades}
+StormProfessional {Mestre das Tormentas}
 perkStormProfessional {Dano causado por tempestades reduzido em 30#sStormProfessional#%.}
-Turn180 {Virada Rápida}
+Turn180 {Giro Rápido}
 perkTurn180
 {
 Por um minuto, a manobrabilidade do navio aumenta 4 vezes.
 ~
 Recarga da habilidade: 3 minutos.
 }
-SailingProfessional {Navegação Profissional}
+SailingProfessional {Mestre da Navegação}
 perkSailingProfessional
 {
 Aumenta a velocidade do navio em 20#sSailingProfessional_speed#% e a manobrabilidade em 20#sSailingProfessional_turnrate#%.
 Há 75% de chance de evitar navios comuns no mapa global.
 }
-SeaDogProfessional {Senhor dos Mares}
+SeaDogProfessional {Lobo do Mar}
 perkSeaDogProfessional
 {
-Nem mesmo os mais ousados aventureiros e bandidos se atrevem a tentar a sorte ao avistar a bandeira do Mestre dos Mares. Impede ataques de esquadrões inimigos comuns no mapa global.
+Nem mesmo os mais ousados aventureiros e bandidos se atrevem a tentar a sorte ao avistar a bandeira do Lobo dos Mares. Impede ataques de esquadrões inimigos comuns no mapa global.
 ~
 A habilidade não funciona se houver navios de classe baixa no esquadrão.
 ~
@@ -284,16 +284,16 @@ Funciona durante aventuras em terra e viagens no mapa global.
 ~
 É necessário ter tábuas para reparar o casco e tecido de vela para consertar as velas.
 }
-Builder {Reparo Especialista}
+Builder {Especialista em Reparos}
 perkBuilder {Qualquer reparo consome 10#sBuilder#% menos tábuas e lona de vela.}
-LightRepair {Remendando Buracos}
+LightRepair {Reparos de Emergência}
 perkLightRepair
 {
 A habilidade de bombear água rapidamente e vedar vazamentos no casco em um minuto, sem recursos adicionais. Restaura no máximo 10% da durabilidade disponível do navio.
 ~
 Recarga da habilidade: 3 minutos.
 }
-InstantRepair {Reparo de Emergência}
+InstantRepair {Reparo Imediato}
 perkInstantRepair
 {
 Um reparo rápido, que pode ser feito até mesmo em meio à batalha em troca de uma grande quantidade de tábuas e tecido de vela. Mastros caídos não podem ser restaurados nem a tripulação reabastecida.
@@ -301,7 +301,7 @@ Restauração máxima do casco do navio: 65#sInstantRepair#%.
 ~
 Recarga da habilidade: 90 seg.
 }
-Shipbuilder {Reparo Profissional}
+Shipbuilder {Construtor Naval}
 perkShipbuilder {Qualquer reparo consome 25% menos tábuas e lona de vela. Reparos autônomos são duas vezes mais rápidos.}
 SelfRepair {Auto-Reparo}
 perkSelfRepair
@@ -445,7 +445,7 @@ Ao reunir a coleção completa de mapas no atlas, o personagem se tornou um mest
 ~
 Velocidade do navio no mapa global aumentada em 5%.
 }
-GhostsGift {Presente Fantasma}
+GhostsGift {Dádiva Fantasmagórica}
 perkGhostsGift
 {
 Após uma vitória brilhante sobre o temido Flying Dutchman, o personagem sentiu o poderoso feitiço do capitão amaldiçoado.
